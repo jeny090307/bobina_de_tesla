@@ -1,0 +1,7 @@
+# Archivos generados / locales (no se suben a GitHub)
+__pycache__/
+*.pyc
+database/tesla.db
+node_modules/
+android/
+.DS_Store
